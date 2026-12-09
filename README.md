@@ -144,4 +144,4 @@ Open [FastAPI’s interactive documentation](http://localhost:8000/docs) while t
 | [app.py](app.py) | FastAPI routes, SQLite state, approval, courier delay simulation, and delivery handoff |
 | [supplier_ai.py](supplier_ai.py) | Structured extraction from supplier messages |
 
-**Team SheCodes** · Avni Bamola and Manya
+**Team SheCodes** · Avni Bamola and Manya Chauhan
