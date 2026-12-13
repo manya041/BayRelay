@@ -76,7 +76,7 @@ flowchart TD
 Use **Python 3.13** and **Node.js 22.12+** with npm. The commands below use macOS or Linux shells.
 
 ```bash
-git clone --branch recovery-studio-redesign https://github.com/AvniBamola/BayRelay.git
+git clone --branch recovery-studio-redesign https://github.com/manya041/BayRelay.git
 cd BayRelay
 ```
 
